@@ -1,0 +1,11 @@
+name = "erdos_19_lean4_bounds"
+version = "1.0.0"
+defaultTargets = ["Erdos19.LocalExposure", "Erdos19.CapacitatedSelector", "Erdos19.ParityAllocation", "Erdos19.WeightedParityObstruction", "Erdos19.ShiftedProductTransfer", "Erdos19.MarginalCapacity", "Erdos19.GramCode"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "Erdos19"
