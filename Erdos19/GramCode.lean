@@ -6,7 +6,7 @@ import Mathlib.Tactic.Ring
 
 open scoped BigOperators
 
-namespace Eva19.GramCode
+namespace Erdos19.GramCode
 
 /-- Sum bounds with one distinguished entry and a uniform bound on the other entries. -/
 theorem sum_le_of_diag_offdiag {ι : Type*} (I : Finset ι) (f : ι → ℝ)
@@ -84,8 +84,8 @@ theorem gram_code_bound {ι α : Type*} (I : Finset ι) (X : Finset α) (r : ι 
       mul_le_mul_of_nonneg_left he (Nat.cast_nonneg X.card)
     _ = (I.card : ℝ) * ((X.card : ℝ) * B) := by ring
 
-end Eva19.GramCode
+end Erdos19.GramCode
 
-#print axioms Eva19.GramCode.sum_le_of_diag_offdiag
-#print axioms Eva19.GramCode.gram_row_bound
-#print axioms Eva19.GramCode.gram_code_bound
+#print axioms Erdos19.GramCode.sum_le_of_diag_offdiag
+#print axioms Erdos19.GramCode.gram_row_bound
+#print axioms Erdos19.GramCode.gram_code_bound
